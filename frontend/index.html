@@ -6,20 +6,90 @@
     <meta name="color-scheme" content="dark light" />
     <script src="/theme-init.js"></script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>KIMOVOLT LAB — Интерактивная лаборатория электроники</title>
+    <title>KIMOVOLT LAB — Онлайн-лаборатория электроники и симулятор цепей</title>
     <meta
       name="description"
-      content="KIMOVOLT LAB: интерактивная платформа для изучения электроники с настоящим симулятором цепей, виртуальными приборами, уроками и проектами на Arduino и ESP32."
+      content="KIMOVOLT LAB (kimovolt.com) — бесплатная онлайн-лаборатория электроники: интерактивный симулятор электрических цепей (SPICE), виртуальный осциллограф и мультиметр, уроки, проекты на Arduino и ESP32."
     />
-    <meta property="og:title" content="KIMOVOLT LAB — Не просто изучай электронику. Заставь её работать." />
+    <meta
+      name="keywords"
+      content="онлайн лаборатория электроники, симулятор электрических цепей онлайн, виртуальный осциллограф, мультиметр онлайн, обучение электронике, Arduino проекты, ESP32, SPICE симулятор, KIMOVOLT, KIMOVOLT LAB, online electronics lab, circuit simulator"
+    />
+    <meta name="author" content="Igor Kondratiuk (KIMovchanin)" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://kimovolt.com/" />
+    <meta property="og:site_name" content="KIMOVOLT LAB" />
+    <meta property="og:url" content="https://kimovolt.com/" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="KIMOVOLT LAB — Онлайн-лаборатория электроники и симулятор цепей" />
     <meta
       property="og:description"
-      content="Собери свою первую электрическую цепь, измеряй ток и напряжение, исследуй сигналы осциллографом и переходи к реальным устройствам."
+      content="Собери свою первую электрическую цепь в браузере, измеряй ток и напряжение виртуальным мультиметром и осциллографом, изучай уроки и переходи к Arduino и ESP32."
     />
     <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="KIMOVOLT LAB — Онлайн-лаборатория электроники и симулятор цепей" />
+    <meta
+      name="twitter:description"
+      content="Бесплатная онлайн-лаборатория электроники: SPICE-симулятор цепей, виртуальный осциллограф, мультиметр, уроки, Arduino и ESP32."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://kimovolt.com/#website",
+            "url": "https://kimovolt.com/",
+            "name": "KIMOVOLT LAB",
+            "alternateName": ["KIMOVOLT", "Онлайн-лаборатория электроники KIMOVOLT LAB"],
+            "inLanguage": ["ru", "en"],
+            "publisher": { "@id": "https://www.kimovchanin.work/#person" }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://kimovolt.com/#app",
+            "name": "KIMOVOLT LAB — Онлайн-лаборатория электроники",
+            "alternateName": "KIMOVOLT Online Electronics Lab & Circuit Simulator",
+            "url": "https://kimovolt.com/",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Web",
+            "inLanguage": ["ru", "en"],
+            "description": "Интерактивная онлайн-лаборатория электроники: симулятор электрических цепей (SPICE), виртуальный осциллограф и мультиметр, пошаговые уроки и проекты на Arduino и ESP32.",
+            "featureList": [
+              "Интерактивный SPICE-симулятор электрических цепей в браузере",
+              "Виртуальный осциллограф и цифровой мультиметр",
+              "Интерактивные уроки по основам электроники",
+              "Практические проекты для Arduino и ESP32"
+            ],
+            "author": {
+              "@type": "Person",
+              "@id": "https://www.kimovchanin.work/#person",
+              "name": "Игорь Кондратюк",
+              "alternateName": "KIMovchanin",
+              "url": "https://www.kimovchanin.work/"
+            },
+            "sameAs": ["https://github.com/KIMovchanin/kimovolt"],
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>KIMOVOLT LAB — Онлайн-лаборатория электроники и симулятор электрических цепей</h1>
+        <p>Интерактивная учебная платформа для изучения электроники: браузерный SPICE-симулятор цепей, виртуальный осциллограф и мультиметр, уроки и проекты на Arduino и ESP32. Interactive online electronics lab and circuit simulator by Igor Kondratiuk (KIMovchanin).</p>
+        <p><a href="https://www.kimovchanin.work/">KIMovchanin Studio</a> · <a href="https://github.com/KIMovchanin/kimovolt">GitHub KIMOVOLT LAB</a></p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
